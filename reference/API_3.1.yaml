@@ -5,6 +5,7 @@ info:
   title: API_3.1
   version: '1.0'
   summary: dfsfsdfdfsdfsdf
+  description: dfsdfsd
 servers:
   - url: 'http://localhost:3000'
 paths:
